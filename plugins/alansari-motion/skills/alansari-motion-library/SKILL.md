@@ -1,6 +1,6 @@
 ---
 name: alansari-motion-library
-description: Applies the Alansari.Tech Motion Library when editing Reels, TikTok or Shorts videos - motions (M-001 to M-1000), fonts (FA-xx, FE-xx), colour palettes (CP-xx), caption styles (CS-xx), elements (EL-xx), full Reel recipes (R-xx) and sound effects (SX-xx). Use whenever the user names any of these IDs or names (for example M-016, Circle Reveal, CS-01, R-12, SX-09), says مكتبة الموشن or طبّق حركة, or pastes a prompt copied from the library site or its basket.
+description: Applies the Alansari.Tech Motion Library when editing Reels, TikTok or Shorts videos - motions (M-001 to M-1000), fonts (FA-xx, FE-xx), colour palettes (CP-xx), caption styles (CS-xx), elements (EL-xx), full Reel recipes (R-xx), sound effects (SX-xx), opening hooks (H-xx), colour LUTs (LT-xx) and animated backgrounds (BG-xx). Use whenever the user names any of these IDs or names (for example M-016, Circle Reveal, CS-01, R-12, SX-09, H-06, LT-03), says مكتبة الموشن or طبّق حركة, or pastes a prompt copied from the library site or its basket.
 ---
 
 # Alansari.Tech Motion Library
@@ -14,7 +14,7 @@ The full library ships with this plugin (it updates whenever the plugin syncs):
 - `references/alansari-motion-library.md` (English descriptions)
 - `references/alansari-motion-library.json` (machine-readable, includes the Fonts list with file URLs)
 
-Search for the ID or name the user gave (for example grep for `M-016`, `FA-02`, `CP-04`, `CS-01`, `EL-04`, `R-12` or `SX-09`) and read only that entry. Do not load the whole file.
+Search for the ID or name the user gave (for example grep for `M-016`, `FA-02`, `CP-04`, `CS-01`, `EL-04`, `R-12`, `SX-09`, `H-06`, `LT-03` or `BG-02`) and read only that entry. Do not load the whole file.
 
 Optionally, if web access is available, a live per-category copy exists. Read the small index first, then only the one category file that holds the ID (never the whole library, large pages get truncated):
 https://alansariteach.github.io/motion-library/lib/INDEX.md
@@ -32,6 +32,10 @@ Use the live copy only if it differs from the bundled entry.
 - Elements (EL-xx): follow the element spec; ask for its content if missing.
 - Recipes (R-xx): apply every step in order with the recipe's font, palette and caption style; look up each ID it lists.
 - Sounds (SX-xx): download the MP3 from its URL (CC0, free for any use) and mix it softly under the voice (about -18 dB below speech) on the exact motion frame. Every motion has a "Suggested sound"; add it unless the user says no sound.
+- Hooks (H-xx): show the line as big centred text in the first 3 seconds with the listed motion and sound.
+- LUTs (LT-xx): download the .cube file and grade the whole video with it before adding text and motions (ffmpeg -vf lut3d=file.cube).
+- Backgrounds (BG-xx): draw the looping background in the user's colours (or CP-01), subtle behind the content.
+- A prompt may end with a "Use my brand" line (colours, font, name, handle, logo): apply it to everything in the video.
 - Fonts: use the Fonts table entry (ID, name, Google Fonts link, file URL). Use an Arabic font (FA-xx) for Arabic text. Download and register the font before rendering.
 
 ## Step 3: check

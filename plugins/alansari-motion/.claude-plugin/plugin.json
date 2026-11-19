@@ -1,7 +1,7 @@
 {
   "name": "alansari-motion",
-  "description": "Alansari.Tech Motion Library: 1000 named motions, 123 fonts, colour palettes, caption styles, elements, Reel recipes and CC0 sounds, applied by ID.",
-  "version": "1.1.0",
+  "description": "Alansari.Tech Motion Library: 1000 named motions, 123 fonts, colour palettes, caption styles, elements, Reel recipes, CC0 sounds, hooks, LUTs and backgrounds, applied by ID.",
+  "version": "1.2.0",
   "author": { "name": "Alansari.Tech", "url": "https://alansari.tech" },
   "homepage": "https://alansariteach.github.io/motion-library/"
 }

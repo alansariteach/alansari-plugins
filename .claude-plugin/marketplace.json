@@ -7,7 +7,7 @@
       "name": "alansari-motion",
       "source": "./plugins/alansari-motion",
       "description": "مكتبة الموشن: 1000 حركة و123 خط و24 باليتة ألوان و16 ستايل كابشن و18 عنصر و12 قالب ريل و28 صوت و30 هوك و10 فلاتر ألوان و10 خلفيات، كلها بأرقام ثابتة. قول لـClaude الرقم (مثل M-016 أو CS-01 أو R-12) وهو يطبقه على الفيديو.",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "author": { "name": "Alansari.Tech" },
       "homepage": "https://alansaritech.com/motion/",
       "keywords": ["motion", "video", "reels", "arabic", "fonts"]

@@ -17,7 +17,7 @@ The full library ships with this plugin (it updates whenever the plugin syncs):
 Search for the ID or name the user gave (for example grep for `M-016`, `FA-02`, `CP-04`, `CS-01`, `EL-04`, `R-12`, `SX-09`, `H-06`, `LT-03` or `BG-02`) and read only that entry. Do not load the whole file.
 
 Optionally, if web access is available, a live per-category copy exists. Read the small index first, then only the one category file that holds the ID (never the whole library, large pages get truncated):
-https://alansariteach.github.io/motion-library/lib/INDEX.md
+https://alansaritech.com/motion/lib/INDEX.md
 Use the live copy only if it differs from the bundled entry.
 
 ## Step 2: apply it
@@ -44,4 +44,4 @@ Export stills of each motion moment and check timing, overlaps and the safe zone
 ## Notes
 - Motion names are English and fixed. Use them as written.
 - Reply in the language the user writes in (usually Gulf Arabic).
-- Visual examples: https://alansariteach.github.io/motion-library/ (button: معاينة المثال).
+- Visual examples: https://alansaritech.com/motion/ (button: معاينة المثال).

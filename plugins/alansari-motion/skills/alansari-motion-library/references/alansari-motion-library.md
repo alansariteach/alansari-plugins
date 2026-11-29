@@ -6268,16 +6268,16 @@
 
 | ID | Name | Use | URL |
 |---|---|---|---|
-| LT-01 | Warm Gulf (دافي خليجي) | Warm skin, golden light. Talking videos indoors. | https://alansariteach.github.io/motion-library/lut/LT-01.cube |
-| LT-02 | Cool Tech (بارد تقني) | Cool blue cast for tech and cyber content. | https://alansariteach.github.io/motion-library/lut/LT-02.cube |
-| LT-03 | Teal & Orange (سينمائي) | Cinema look: teal shadows, warm skin. | https://alansariteach.github.io/motion-library/lut/LT-03.cube |
-| LT-04 | Vintage Film (فيلم قديم) | Faded blacks and soft warm tones. | https://alansariteach.github.io/motion-library/lut/LT-04.cube |
-| LT-05 | Mono Contrast (أبيض وأسود) | Punchy black and white for serious talk. | https://alansariteach.github.io/motion-library/lut/LT-05.cube |
-| LT-06 | Desert Gold (ذهبي صحراوي) | Golden-hour sand tones. | https://alansariteach.github.io/motion-library/lut/LT-06.cube |
-| LT-07 | Matte Soft (مات ناعم) | Low contrast, calm lifestyle look. | https://alansariteach.github.io/motion-library/lut/LT-07.cube |
-| LT-08 | Vivid Pop (حيوي) | Strong colour for products and food. | https://alansariteach.github.io/motion-library/lut/LT-08.cube |
-| LT-09 | Night Neon (ليلي نيون) | Purple-cyan night mood. | https://alansariteach.github.io/motion-library/lut/LT-09.cube |
-| LT-10 | Clean Bright (فاتح نظيف) | Brighter, cleaner image for dim rooms. | https://alansariteach.github.io/motion-library/lut/LT-10.cube |
+| LT-01 | Warm Gulf (دافي خليجي) | Warm skin, golden light. Talking videos indoors. | https://alansaritech.com/motion/lut/LT-01.cube |
+| LT-02 | Cool Tech (بارد تقني) | Cool blue cast for tech and cyber content. | https://alansaritech.com/motion/lut/LT-02.cube |
+| LT-03 | Teal & Orange (سينمائي) | Cinema look: teal shadows, warm skin. | https://alansaritech.com/motion/lut/LT-03.cube |
+| LT-04 | Vintage Film (فيلم قديم) | Faded blacks and soft warm tones. | https://alansaritech.com/motion/lut/LT-04.cube |
+| LT-05 | Mono Contrast (أبيض وأسود) | Punchy black and white for serious talk. | https://alansaritech.com/motion/lut/LT-05.cube |
+| LT-06 | Desert Gold (ذهبي صحراوي) | Golden-hour sand tones. | https://alansaritech.com/motion/lut/LT-06.cube |
+| LT-07 | Matte Soft (مات ناعم) | Low contrast, calm lifestyle look. | https://alansaritech.com/motion/lut/LT-07.cube |
+| LT-08 | Vivid Pop (حيوي) | Strong colour for products and food. | https://alansaritech.com/motion/lut/LT-08.cube |
+| LT-09 | Night Neon (ليلي نيون) | Purple-cyan night mood. | https://alansaritech.com/motion/lut/LT-09.cube |
+| LT-10 | Clean Bright (فاتح نظيف) | Brighter, cleaner image for dim rooms. | https://alansaritech.com/motion/lut/LT-10.cube |
 
 ## BACKGROUNDS — Animated backgrounds
 
@@ -6319,34 +6319,34 @@
 
 | ID | Name | Type | URL |
 |---|---|---|---|
-| SX-01 | Whoosh (ووش) | Whoosh | https://alansariteach.github.io/motion-library/sfx/SX-01.mp3 |
-| SX-02 | Quick Whoosh (ووش سريع) | Whoosh | https://alansariteach.github.io/motion-library/sfx/SX-02.mp3 |
-| SX-03 | Long Swoosh (سووش طويل) | Whoosh | https://alansariteach.github.io/motion-library/sfx/SX-03.mp3 |
-| SX-04 | Swipe (سحبة) | Transition | https://alansariteach.github.io/motion-library/sfx/SX-04.mp3 |
-| SX-05 | Soft Swoosh (سووش ناعم) | Transition | https://alansariteach.github.io/motion-library/sfx/SX-05.mp3 |
-| SX-06 | Hologram Glitch (قلتش هولوغرام) | Transition | https://alansariteach.github.io/motion-library/sfx/SX-06.mp3 |
-| SX-07 | Click (كليك) | Click | https://alansariteach.github.io/motion-library/sfx/SX-07.mp3 |
-| SX-08 | UI Click (كليك واجهة) | Click | https://alansariteach.github.io/motion-library/sfx/SX-08.mp3 |
-| SX-09 | Pop (بوب) | Pop | https://alansariteach.github.io/motion-library/sfx/SX-09.mp3 |
-| SX-10 | Plop (بلوب) | Pop | https://alansariteach.github.io/motion-library/sfx/SX-10.mp3 |
-| SX-11 | Pop In (بوب دخول) | Pop | https://alansariteach.github.io/motion-library/sfx/SX-11.mp3 |
-| SX-12 | Tick (تك) | Tick | https://alansariteach.github.io/motion-library/sfx/SX-12.mp3 |
-| SX-13 | Tiny Tick (تك صغير) | Tick | https://alansariteach.github.io/motion-library/sfx/SX-13.mp3 |
-| SX-14 | Notification Bell (جرس إشعار) | Ding | https://alansariteach.github.io/motion-library/sfx/SX-14.mp3 |
-| SX-15 | Confirm Ding (دينق تأكيد) | Ding | https://alansariteach.github.io/motion-library/sfx/SX-15.mp3 |
-| SX-16 | Triangle Shine (لمعة مثلث) | Ding | https://alansariteach.github.io/motion-library/sfx/SX-16.mp3 |
-| SX-17 | Soft Impact (ضربة ناعمة) | Impact | https://alansariteach.github.io/motion-library/sfx/SX-17.mp3 |
-| SX-18 | Cinematic Impact (ضربة سينمائية) | Impact | https://alansariteach.github.io/motion-library/sfx/SX-18.mp3 |
-| SX-19 | Dramatic Hit (ضربة درامية) | Impact | https://alansariteach.github.io/motion-library/sfx/SX-19.mp3 |
-| SX-20 | Riser (رايزر) | Riser | https://alansariteach.github.io/motion-library/sfx/SX-20.mp3 |
-| SX-21 | Short Riser (رايزر قصير) | Riser | https://alansariteach.github.io/motion-library/sfx/SX-21.mp3 |
-| SX-22 | Rewind (ترجيع) | Riser | https://alansariteach.github.io/motion-library/sfx/SX-22.mp3 |
-| SX-23 | Glitch (قلتش) | Glitch | https://alansariteach.github.io/motion-library/sfx/SX-23.mp3 |
-| SX-24 | VHS Rewind (ترجيع VHS) | Glitch | https://alansariteach.github.io/motion-library/sfx/SX-24.mp3 |
-| SX-25 | Keyboard Typing (كتابة كيبورد) | Typing | https://alansariteach.github.io/motion-library/sfx/SX-25.mp3 |
-| SX-26 | Digital Typing (كتابة رقمية) | Typing | https://alansariteach.github.io/motion-library/sfx/SX-26.mp3 |
-| SX-27 | Data Reveal (كشف بيانات) | Typing | https://alansariteach.github.io/motion-library/sfx/SX-27.mp3 |
-| SX-28 | Digital Blip (بليب رقمي) | UI | https://alansariteach.github.io/motion-library/sfx/SX-28.mp3 |
+| SX-01 | Whoosh (ووش) | Whoosh | https://alansaritech.com/motion/sfx/SX-01.mp3 |
+| SX-02 | Quick Whoosh (ووش سريع) | Whoosh | https://alansaritech.com/motion/sfx/SX-02.mp3 |
+| SX-03 | Long Swoosh (سووش طويل) | Whoosh | https://alansaritech.com/motion/sfx/SX-03.mp3 |
+| SX-04 | Swipe (سحبة) | Transition | https://alansaritech.com/motion/sfx/SX-04.mp3 |
+| SX-05 | Soft Swoosh (سووش ناعم) | Transition | https://alansaritech.com/motion/sfx/SX-05.mp3 |
+| SX-06 | Hologram Glitch (قلتش هولوغرام) | Transition | https://alansaritech.com/motion/sfx/SX-06.mp3 |
+| SX-07 | Click (كليك) | Click | https://alansaritech.com/motion/sfx/SX-07.mp3 |
+| SX-08 | UI Click (كليك واجهة) | Click | https://alansaritech.com/motion/sfx/SX-08.mp3 |
+| SX-09 | Pop (بوب) | Pop | https://alansaritech.com/motion/sfx/SX-09.mp3 |
+| SX-10 | Plop (بلوب) | Pop | https://alansaritech.com/motion/sfx/SX-10.mp3 |
+| SX-11 | Pop In (بوب دخول) | Pop | https://alansaritech.com/motion/sfx/SX-11.mp3 |
+| SX-12 | Tick (تك) | Tick | https://alansaritech.com/motion/sfx/SX-12.mp3 |
+| SX-13 | Tiny Tick (تك صغير) | Tick | https://alansaritech.com/motion/sfx/SX-13.mp3 |
+| SX-14 | Notification Bell (جرس إشعار) | Ding | https://alansaritech.com/motion/sfx/SX-14.mp3 |
+| SX-15 | Confirm Ding (دينق تأكيد) | Ding | https://alansaritech.com/motion/sfx/SX-15.mp3 |
+| SX-16 | Triangle Shine (لمعة مثلث) | Ding | https://alansaritech.com/motion/sfx/SX-16.mp3 |
+| SX-17 | Soft Impact (ضربة ناعمة) | Impact | https://alansaritech.com/motion/sfx/SX-17.mp3 |
+| SX-18 | Cinematic Impact (ضربة سينمائية) | Impact | https://alansaritech.com/motion/sfx/SX-18.mp3 |
+| SX-19 | Dramatic Hit (ضربة درامية) | Impact | https://alansaritech.com/motion/sfx/SX-19.mp3 |
+| SX-20 | Riser (رايزر) | Riser | https://alansaritech.com/motion/sfx/SX-20.mp3 |
+| SX-21 | Short Riser (رايزر قصير) | Riser | https://alansaritech.com/motion/sfx/SX-21.mp3 |
+| SX-22 | Rewind (ترجيع) | Riser | https://alansaritech.com/motion/sfx/SX-22.mp3 |
+| SX-23 | Glitch (قلتش) | Glitch | https://alansaritech.com/motion/sfx/SX-23.mp3 |
+| SX-24 | VHS Rewind (ترجيع VHS) | Glitch | https://alansaritech.com/motion/sfx/SX-24.mp3 |
+| SX-25 | Keyboard Typing (كتابة كيبورد) | Typing | https://alansaritech.com/motion/sfx/SX-25.mp3 |
+| SX-26 | Digital Typing (كتابة رقمية) | Typing | https://alansaritech.com/motion/sfx/SX-26.mp3 |
+| SX-27 | Data Reveal (كشف بيانات) | Typing | https://alansaritech.com/motion/sfx/SX-27.mp3 |
+| SX-28 | Digital Blip (بليب رقمي) | UI | https://alansaritech.com/motion/sfx/SX-28.mp3 |
 
 ---
 @alansari.tech · Instagram: instagram.com/alansari.tech · Telegram: t.me/Alansaritech · Email: info@alansaritech.com

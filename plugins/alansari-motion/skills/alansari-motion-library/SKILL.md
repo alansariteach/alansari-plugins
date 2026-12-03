@@ -1,6 +1,6 @@
 ---
 name: alansari-motion-library
-description: Applies the Alansari.Tech Motion Library when editing Reels, TikTok or Shorts videos - motions (M-001 to M-1093), fonts (FA-xx, FE-xx), colour palettes (CP-xx), caption styles (CS-xx), elements (EL-xx), full Reel recipes (R-xx), sound effects (SX-xx), opening hooks (H-xx), colour LUTs (LT-xx) and animated backgrounds (BG-xx). Use whenever the user names any of these IDs or names (for example M-016, Circle Reveal, CS-01, R-12, SX-09, H-06, LT-03), says مكتبة الموشن or طبّق حركة, or pastes a prompt copied from the library site or its basket.
+description: Applies the Alansari.Tech Motion Library when editing Reels, TikTok or Shorts videos - motions (M-001 to M-1095), fonts (FA-xx, FE-xx), colour palettes (CP-xx), caption styles (CS-xx), elements (EL-xx), full Reel recipes (R-xx), sound effects (SX-xx), opening hooks (H-xx), colour LUTs (LT-xx) and animated backgrounds (BG-xx). Use whenever the user names any of these IDs or names (for example M-016, Circle Reveal, CS-01, R-12, SX-09, H-06, LT-03), says مكتبة الموشن or طبّق حركة, or pastes a prompt copied from the library site or its basket.
 ---
 
 # Alansari.Tech Motion Library

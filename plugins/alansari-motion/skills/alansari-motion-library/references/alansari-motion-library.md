@@ -1,6 +1,6 @@
 # Alansari.Tech Motion Library v2.0
 
-1093 named motion presets for AI-assisted video editing (Instagram Reels / TikTok / Shorts).
+1095 named motion presets for AI-assisted video editing (Instagram Reels / TikTok / Shorts).
 
 ## Instructions for the AI editor
 - When the user names a motion by ID (e.g. `M-016`) or by name, implement it exactly as specified below.
@@ -4568,6 +4568,14 @@
 - Variant of M-213. use gold #FFC857 instead of the coral accent.
 - **Content the user must provide:** same as M-213
 
+### M-1094 · Laffa (Words Around You)
+- **Suggested sound:** SX-03 Long Swoosh
+- **When to use:** Your words wrap around you: they come from behind, pass in front of you and disappear behind you again.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.2s loop
+- **Easing:** easeInOutSine
+- **Spec:** Split the text into short captions (3 words, 4 when the text is long) and give each an equal share of the clip; one key word per caption is yellow (#FFD21F), the rest white with a soft glow and dark shadow. Each caption rides a ring tilted toward the camera (front lower) around the person’s chest: it enters from behind on the right, swings to the front of the chest (ease-out, first 30%), drifts slowly, then swings away behind on the left (ease-in-out, last 28%). A thin white line leads the words and fades out. Use the person matte so the half of the ring that is behind the body is hidden by it; the back half is drawn at 55% opacity. In the Studio the ring follows the detected head and body automatically; drag or resize it to adjust.
+
 ## AUD — Audio & Beat
 
 ### M-214 · Waveform
@@ -6402,6 +6410,14 @@
 - **Duration:** 3.4s loop
 - **Easing:** easeOutBack
 - **Spec:** At the lower part of the frame a red “عاجل” (breaking) tag with a blinking white dot slides in from the right, then a white bar stretches out beside it and the headline “خبر مهم الحين” rises into it. Holds, then fades. Fills any video size; the text can be changed.
+
+### M-1095 · Flying Paper
+- **Suggested sound:** SX-01 Whoosh
+- **When to use:** Paper sheets fly across the screen, flipping and tumbling.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 4s loop
+- **Easing:** easeInOutSine
+- **Spec:** Seven off-white paper sheets (a title bar and grey text lines; one has a ••••• password field, one a red ✕ stamp) fly across the whole frame on curved paths from different edges, each flipping over and curling as it tumbles, with a soft drop shadow. They keep coming in a continuous stream (about one every 0.6 s). Fills any video size.
 
 ## Fonts
 

@@ -14121,6 +14121,21 @@
       "suggested_sound": "SX-17"
     },
     {
+      "id": "M-1094",
+      "category": "PER",
+      "name_en": "Laffa (Words Around You)",
+      "name_ar": "لفّة (كلام يلف حولك)",
+      "when_to_use_ar": "كلامك يلف حولك: يطلع من وراك، يمر قدامك، ويرجع يختفي وراك.",
+      "when_to_use_en": "Your words wrap around you: they come from behind, pass in front of you and disappear behind you again.",
+      "duration": "3.2s loop",
+      "easing": "easeInOutSine",
+      "spec_ar": "قسّم الكلام لجمل قصيرة (3 كلمات، أو 4 إذا الكلام طويل) وكل جملة تاخذ نفس الوقت من الكليب؛ بكل جملة كلمة مهمة بالأصفر (#FFD21F) والباجي أبيض مع توهج خفيف وظل غامق. كل جملة تمشي على حلقة مايلة صوب الكاميرا (قدامها أوطى) حول صدر الشخص: تدخل من ورا يمين، تلف لين قدام الصدر (بنعومة، أول 30%)، تمشي ببطء، وبعدين تلف وتختفي ورا يسار (آخر 28%). وقدام الكلام خط أبيض رفيع يخف. استخدم قناع الشخص عشان نص الحلقة اللي ورا الجسم ينخفي وراه، والنص اللي ورا يكون بشفافية 55%. بالاستوديو الحلقة تلحق الراس والجسم بروحها، وتقدر تسحبها أو تكبرها.",
+      "spec_en": "Split the text into short captions (3 words, 4 when the text is long) and give each an equal share of the clip; one key word per caption is yellow (#FFD21F), the rest white with a soft glow and dark shadow. Each caption rides a ring tilted toward the camera (front lower) around the person’s chest: it enters from behind on the right, swings to the front of the chest (ease-out, first 30%), drifts slowly, then swings away behind on the left (ease-in-out, last 28%). A thin white line leads the words and fades out. Use the person matte so the half of the ring that is behind the body is hidden by it; the back half is drawn at 55% opacity. In the Studio the ring follows the detected head and body automatically; drag or resize it to adjust.",
+      "variant_of": null,
+      "content_needed": [],
+      "suggested_sound": "SX-03"
+    },
+    {
       "id": "M-214",
       "category": "AUD",
       "name_en": "Waveform",
@@ -19608,6 +19623,21 @@
       "variant_of": null,
       "content_needed": [],
       "suggested_sound": "SX-19"
+    },
+    {
+      "id": "M-1095",
+      "category": "OBJ",
+      "name_en": "Flying Paper",
+      "name_ar": "أوراق تطير",
+      "when_to_use_ar": "أوراق تطير على الشاشة وتنقلب وتتقلب.",
+      "when_to_use_en": "Paper sheets fly across the screen, flipping and tumbling.",
+      "duration": "4s loop",
+      "easing": "easeInOutSine",
+      "spec_ar": "سبع ورقات بيضا (فيها عنوان وخطوط كتابة رمادية؛ وحدة فيها خانة باسورد ••••• ووحدة عليها ختم ✕ أحمر) تطير على الشاشة كلها بمسارات منحنية من أطراف مختلفة، وكل ورقة تنقلب وتنطوي وهي تتقلب، ومعاها ظل خفيف. تظل تيي ورا بعض بدون وقفة (تقريباً ورقة كل 0.6 ثانية). تتعبى على أي مقاس فيديو.",
+      "spec_en": "Seven off-white paper sheets (a title bar and grey text lines; one has a ••••• password field, one a red ✕ stamp) fly across the whole frame on curved paths from different edges, each flipping over and curling as it tumbles, with a soft drop shadow. They keep coming in a continuous stream (about one every 0.6 s). Fills any video size.",
+      "variant_of": null,
+      "content_needed": [],
+      "suggested_sound": "SX-01"
     }
   ],
   "fonts": [

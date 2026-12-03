@@ -9,4 +9,4 @@ Customize > Plugins > Add > Add marketplace > Add from a repository > `alansari-
 /plugin install alansari-motion --marketplace alansariteach/alansari-plugins
 ```
 
-Plugin: **alansari-motion** — 1000 motion presets + 123 fonts, applied by ID.
+Plugin: **alansari-motion** — 1068 motion presets + 123 fonts, applied by ID.

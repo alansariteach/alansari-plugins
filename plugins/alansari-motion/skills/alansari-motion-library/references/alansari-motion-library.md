@@ -1,6 +1,6 @@
 # Alansari.Tech Motion Library v2.0
 
-1000 named motion presets for AI-assisted video editing (Instagram Reels / TikTok / Shorts).
+1068 named motion presets for AI-assisted video editing (Instagram Reels / TikTok / Shorts).
 
 ## Instructions for the AI editor
 - When the user names a motion by ID (e.g. `M-016`) or by name, implement it exactly as specified below.
@@ -5750,6 +5750,458 @@
 - **Suggested sound:** SX-23 Glitch
 - Variant of M-266. use gold #FFC857 instead of the coral accent.
 - **Content the user must provide:** same as M-266
+
+## PCK — Overlay Pack
+
+### M-1001 · Light Streaks
+- **Suggested sound:** SX-02 Quick Whoosh
+- **When to use:** Colored light streaks fly across the frame.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.6s loop
+- **Easing:** easeInOutCubic
+- **Spec:** Five thin anamorphic light streaks (cyan, pink, gold, white, violet), each about 1% of the frame high with a soft glow, fly from left to right across the frame at different heights, 0.12s apart, each crossing in about 1.8s with a fade in and out.
+
+### M-1002 · Camera Flashes
+- **Suggested sound:** SX-07 Click
+- **When to use:** Paparazzi camera flashes pop around the frame.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeInOutCubic
+- **Spec:** Seven bright white camera flashes pop at random spots around the frame, 0.27s apart; each one bursts from 40% to full size in 3% of the loop and fades out by 12%. The whole frame brightens to 35% white on two of them.
+
+### M-1003 · Prism Leak
+- **Suggested sound:** SX-05 Soft Swoosh
+- **When to use:** A soft rainbow light leak drifts across the shot.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.2s loop
+- **Easing:** easeInOutCubic
+- **Spec:** A wide, very blurred rainbow band (red, orange, yellow, green, blue, violet at about 50% opacity) tilted -25° drifts diagonally from the top-left to the bottom-right over the loop, fading in over the first quarter and out at the end.
+
+### M-1004 · Neon Frame
+- **Suggested sound:** SX-28 Digital Blip
+- **When to use:** Neon tubes flicker on around the edges of the frame.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeInOutCubic
+- **Spec:** Four neon tubes (pink and cyan, alternating) frame the shot about 6% in from the edges, with a strong glow. They switch on one after another with a neon flicker (on, dim, on, dim, on), stay lit, flicker once more and switch off at the end.
+
+### M-1005 · Torn Paper Wipe
+- **Suggested sound:** SX-04 Swipe
+- **When to use:** Two torn paper sheets sweep up over the shot and away.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeInOutCubic
+- **Spec:** Two cream paper sheets with jagged torn top edges slide up from below and cover the whole frame (30% of the loop), hold, then keep moving up and out of the top, revealing the next shot. The second sheet trails 0.08s behind the first.
+
+### M-1017 · Torn Paper Wipe · White
+- **Suggested sound:** SX-04 Swipe
+- Variant of M-1005. everything in white (#FFFFFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1005
+
+### M-1018 · Torn Paper Wipe · Black
+- **Suggested sound:** SX-04 Swipe
+- Variant of M-1005. everything in black (#0A0A0B) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1005
+
+### M-1019 · Torn Paper Wipe · Red
+- **Suggested sound:** SX-04 Swipe
+- Variant of M-1005. everything in red (#E5262E) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1005
+
+### M-1020 · Torn Paper Wipe · Blue
+- **Suggested sound:** SX-04 Swipe
+- Variant of M-1005. everything in blue (#1F6BFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1005
+
+### M-1021 · Torn Paper Wipe · Yellow
+- **Suggested sound:** SX-04 Swipe
+- Variant of M-1005. everything in yellow (#FFD23F) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1005
+
+### M-1022 · Torn Paper Wipe · Green
+- **Suggested sound:** SX-04 Swipe
+- Variant of M-1005. everything in green (#22C55E) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1005
+
+### M-1023 · Torn Paper Wipe · Pink
+- **Suggested sound:** SX-04 Swipe
+- Variant of M-1005. everything in pink (#FF3EA5) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1005
+
+### M-1024 · Torn Paper Wipe · Purple
+- **Suggested sound:** SX-04 Swipe
+- Variant of M-1005. everything in purple (#7B2CFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1005
+
+### M-1006 · Block Grid Wipe
+- **Suggested sound:** SX-01 Whoosh
+- **When to use:** Squares fill the screen in a wave, then clear it.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeInOutCubic
+- **Spec:** A grid of squares, 6 across, grows in a diagonal wave from the top-right corner (each square scales up from 0 with a 45° turn, 0.035s after its neighbour) until the frame is covered in accent and white squares, holds, then shrinks away in the same wave order to reveal the next shot.
+
+### M-1025 · Block Grid Wipe · White
+- **Suggested sound:** SX-01 Whoosh
+- Variant of M-1006. everything in white (#FFFFFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1006
+
+### M-1026 · Block Grid Wipe · Black
+- **Suggested sound:** SX-01 Whoosh
+- Variant of M-1006. everything in black (#0A0A0B) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1006
+
+### M-1027 · Block Grid Wipe · Red
+- **Suggested sound:** SX-01 Whoosh
+- Variant of M-1006. everything in red (#E5262E) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1006
+
+### M-1028 · Block Grid Wipe · Blue
+- **Suggested sound:** SX-01 Whoosh
+- Variant of M-1006. everything in blue (#1F6BFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1006
+
+### M-1029 · Block Grid Wipe · Yellow
+- **Suggested sound:** SX-01 Whoosh
+- Variant of M-1006. everything in yellow (#FFD23F) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1006
+
+### M-1030 · Block Grid Wipe · Green
+- **Suggested sound:** SX-01 Whoosh
+- Variant of M-1006. everything in green (#22C55E) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1006
+
+### M-1031 · Block Grid Wipe · Pink
+- **Suggested sound:** SX-01 Whoosh
+- Variant of M-1006. everything in pink (#FF3EA5) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1006
+
+### M-1032 · Block Grid Wipe · Purple
+- **Suggested sound:** SX-01 Whoosh
+- Variant of M-1006. everything in purple (#7B2CFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1006
+
+### M-1007 · Brush Stroke Wipe
+- **Suggested sound:** SX-03 Long Swoosh
+- **When to use:** Thick paint strokes sweep across and cover the shot.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.6s loop
+- **Easing:** easeInOutCubic
+- **Spec:** Four thick, slightly curved paint strokes (accent and white, alternating direction) paint across the frame one after another 0.12s apart until it is covered, hold, then wipe off in the same direction to reveal the next shot.
+
+### M-1033 · Brush Stroke Wipe · White
+- **Suggested sound:** SX-03 Long Swoosh
+- Variant of M-1007. everything in white (#FFFFFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1007
+
+### M-1034 · Brush Stroke Wipe · Black
+- **Suggested sound:** SX-03 Long Swoosh
+- Variant of M-1007. everything in black (#0A0A0B) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1007
+
+### M-1035 · Brush Stroke Wipe · Red
+- **Suggested sound:** SX-03 Long Swoosh
+- Variant of M-1007. everything in red (#E5262E) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1007
+
+### M-1036 · Brush Stroke Wipe · Blue
+- **Suggested sound:** SX-03 Long Swoosh
+- Variant of M-1007. everything in blue (#1F6BFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1007
+
+### M-1037 · Brush Stroke Wipe · Yellow
+- **Suggested sound:** SX-03 Long Swoosh
+- Variant of M-1007. everything in yellow (#FFD23F) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1007
+
+### M-1038 · Brush Stroke Wipe · Green
+- **Suggested sound:** SX-03 Long Swoosh
+- Variant of M-1007. everything in green (#22C55E) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1007
+
+### M-1039 · Brush Stroke Wipe · Pink
+- **Suggested sound:** SX-03 Long Swoosh
+- Variant of M-1007. everything in pink (#FF3EA5) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1007
+
+### M-1040 · Brush Stroke Wipe · Purple
+- **Suggested sound:** SX-03 Long Swoosh
+- Variant of M-1007. everything in purple (#7B2CFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1007
+
+### M-1008 · Halftone Wipe
+- **Suggested sound:** SX-05 Soft Swoosh
+- **When to use:** Dots grow until they cover the shot, then shrink away.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeInOutCubic
+- **Spec:** A halftone grid of accent dots (about 7% of the frame width apart) grows from nothing until the dots merge and cover the frame (40% of the loop), holds, then shrinks back to nothing to reveal the next shot.
+
+### M-1041 · Halftone Wipe · White
+- **Suggested sound:** SX-05 Soft Swoosh
+- Variant of M-1008. everything in white (#FFFFFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1008
+
+### M-1042 · Halftone Wipe · Black
+- **Suggested sound:** SX-05 Soft Swoosh
+- Variant of M-1008. everything in black (#0A0A0B) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1008
+
+### M-1043 · Halftone Wipe · Red
+- **Suggested sound:** SX-05 Soft Swoosh
+- Variant of M-1008. everything in red (#E5262E) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1008
+
+### M-1044 · Halftone Wipe · Blue
+- **Suggested sound:** SX-05 Soft Swoosh
+- Variant of M-1008. everything in blue (#1F6BFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1008
+
+### M-1045 · Halftone Wipe · Yellow
+- **Suggested sound:** SX-05 Soft Swoosh
+- Variant of M-1008. everything in yellow (#FFD23F) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1008
+
+### M-1046 · Halftone Wipe · Green
+- **Suggested sound:** SX-05 Soft Swoosh
+- Variant of M-1008. everything in green (#22C55E) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1008
+
+### M-1047 · Halftone Wipe · Pink
+- **Suggested sound:** SX-05 Soft Swoosh
+- Variant of M-1008. everything in pink (#FF3EA5) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1008
+
+### M-1048 · Halftone Wipe · Purple
+- **Suggested sound:** SX-05 Soft Swoosh
+- Variant of M-1008. everything in purple (#7B2CFF) with a lighter or darker shade of it for the second colour.
+- **Content the user must provide:** same as M-1008
+
+### M-1009 · Lightning Bolt
+- **Suggested sound:** SX-19 Dramatic Hit
+- **When to use:** A comic lightning bolt zaps in with a flash.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.6s loop
+- **Easing:** easeInOutCubic
+- **Spec:** A yellow comic lightning bolt with a thick black outline zaps in at the centre: it snaps from 0 to 125% with a twist, settles with a few quick jitters, while the frame flashes pale yellow twice. It holds, then spins out to 0 at the end.
+
+### M-1010 · Doodle Pack
+- **Suggested sound:** SX-16 Triangle Shine
+- **When to use:** Hand-drawn stars, arrows and swirls sketch themselves around the frame.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeInOutCubic
+- **Spec:** Six white and accent hand-drawn doodles (a star, a swirl, an arrow, a heart, sparkle marks, a wavy line) draw themselves around the edges of the frame one after another, 0.16s apart, with a slight hand-drawn wobble, hold, then fade out.
+
+### M-1011 · Score 100
+- **Suggested sound:** SX-17 Soft Impact
+- **When to use:** A bold red “100” sticker with two underlines pops in.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.6s loop
+- **Easing:** easeInOutCubic
+- **Spec:** A bold italic red “100” with a white outline and two red underlines, tilted about -8°, pops in at the centre (0 to 118% and back to 100%), wiggles gently while it holds, then shrinks away.
+
+### M-1012 · Comic Boom
+- **Suggested sound:** SX-18 Cinematic Impact
+- **When to use:** A comic burst with a word punches in and shakes.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.6s loop
+- **Easing:** easeInOutCubic
+- **Spec:** A yellow comic starburst with a black outline and a red inner burst punches in at the centre (0 to 120% with a twist), shakes a few times, holds with a word on it in white with a black outline, then spins out.
+
+### M-1013 · TV Static
+- **Suggested sound:** SX-23 Glitch
+- **When to use:** Old TV static with scan lines rolls over the shot.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeInOutCubic
+- **Spec:** Grey-and-white TV static covers the shot (noise grain jumping position every frame-step), with dark horizontal scan lines and a pale band rolling from top to bottom. It snaps on, holds for about 65% of the loop, then cuts off.
+
+### M-1014 · Smoke Drift
+- **Suggested sound:** SX-05 Soft Swoosh
+- **When to use:** Soft smoke clouds rise and drift across the frame.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 4s loop
+- **Easing:** easeInOutCubic
+- **Spec:** Six large, very soft pale smoke clouds rise from the lower half of the frame, 0.45s apart, each growing from 50% to 125% while drifting sideways and fading out near the top.
+
+### M-1015 · Data Glitch Blocks
+- **Suggested sound:** SX-23 Glitch
+- **When to use:** Colored digital blocks flicker over the shot like a broken signal.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeInOutCubic
+- **Spec:** About 26 flat rectangles in pink, cyan, pale blue, lime, white and violet, different widths (8–48% of the frame) and thin heights (1–7%), blink on at random spots for a few frames each across the loop, like a corrupted digital signal.
+
+### M-1016 · Rising Embers
+- **Suggested sound:** SX-20 Riser
+- **When to use:** Glowing embers float up from the bottom of the frame.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 4s loop
+- **Easing:** easeInOutCubic
+- **Spec:** About 30 small glowing embers (warm white core, orange glow) rise from below the bottom edge, 0.12s apart, swaying left and right as they climb to the top, flickering and fading out on the way.
+
+## OBJ — Animated Elements
+
+### M-1049 · Money Rain
+- **Suggested sound:** SX-09 Pop
+- **When to use:** Banknotes fly and fall over the shot.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** About 18 green banknotes fall from above the top edge across the whole frame, 0.15s apart, each tumbling and flipping in 3D as it drifts sideways to below the bottom edge.
+
+### M-1050 · Stocks Up
+- **Suggested sound:** SX-21 Short Riser
+- **When to use:** A green chart line climbs with an arrow.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A green zig-zag chart line draws itself from the bottom-left up to the top-right over 45% of the loop on a faint grid, with a soft green fill under it; a green arrow head pops at the top end. Holds, then fades.
+
+### M-1051 · Stocks Down
+- **Suggested sound:** SX-19 Dramatic Hit
+- **When to use:** A red chart line falls with an arrow.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** The same chart in red: the zig-zag line draws itself from the top-left down to the bottom-right, a red arrow head pops at the bottom end, holds, then fades.
+
+### M-1052 · Coin Burst
+- **Suggested sound:** SX-16 Triangle Shine
+- **When to use:** Gold coins burst up and rain down.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.6s loop
+- **Easing:** easeOutBack
+- **Spec:** About 14 shiny gold coins burst up from the lower middle of the frame, flying out in an arc to both sides while flipping, then fall off the bottom.
+
+### M-1053 · Rocket Launch
+- **Suggested sound:** SX-20 Riser
+- **When to use:** A rocket shakes, launches and flies off the top.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A white rocket with a red nose and fins sits just below the bottom edge, rises a little, shakes for a moment with a flickering flame and smoke puffs, then accelerates straight up and out of the top, leaving a trail of growing, fading smoke.
+
+### M-1054 · Fire
+- **Suggested sound:** SX-03 Long Swoosh
+- **When to use:** Flames burn along the bottom of the frame.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2s loop
+- **Easing:** easeOutBack
+- **Spec:** A row of seven layered flames (red-orange outside, yellow inside, pale core) burns along the bottom edge with an orange glow, each flame stretching and swaying out of step with its neighbours, looping.
+
+### M-1055 · Idea Bulb
+- **Suggested sound:** SX-16 Triangle Shine
+- **When to use:** A light bulb pops in and switches on with rays.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A light bulb pops in at the centre, then switches on with a quick flicker: the glass turns yellow and glows, and twelve yellow rays grow and slowly turn around it. Holds, then shrinks away.
+
+### M-1056 · Thumbs Up
+- **Suggested sound:** SX-09 Pop
+- **When to use:** A blue thumbs-up badge pops in and bounces.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeOutBack
+- **Spec:** A round blue badge with a white thumbs-up pops in at the centre with a burst of blue and yellow dots, the thumb gives a little wave, holds, then shrinks away.
+
+### M-1057 · Thumbs Down
+- **Suggested sound:** SX-10 Plop
+- **When to use:** A red thumbs-down badge pops in and shakes.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeOutBack
+- **Spec:** The same badge in red with the thumb pointing down, popping in with a burst of dots, giving a little shake, holding, then shrinking away.
+
+### M-1058 · Right and Wrong
+- **Suggested sound:** SX-15 Confirm Ding
+- **When to use:** A green tick and a red cross stamp in side by side.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A green circle with a white tick pops in on the left (the tick draws itself), then 0.35s later a red circle with a white cross pops in on the right. Both hold, then shrink away. Use them to compare right and wrong.
+
+### M-1059 · Question Marks
+- **Suggested sound:** SX-10 Plop
+- **When to use:** Question marks float up around the frame.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** Eight big white and yellow question marks of different sizes rise from below at spots around the frame, 0.2s apart, rocking gently as they float up and fade out.
+
+### M-1060 · Warning Alert
+- **Suggested sound:** SX-14 Notification Bell
+- **When to use:** A red warning sign flashes with a red glow on the edges.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A red warning triangle with a white “!” pops in at the centre and shakes, while the edges of the frame pulse with a red glow four times. Holds, then shrinks away.
+
+### M-1061 · Star Rating
+- **Suggested sound:** SX-15 Confirm Ding
+- **When to use:** Five stars fill in one by one.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A row of five empty star outlines across the middle; the stars fill gold one after another, 0.22s apart, each popping with a little spin. All five hold, then pop away.
+
+### M-1062 · Ticking Clock
+- **Suggested sound:** SX-12 Tick
+- **When to use:** A clock’s hands race round as it ticks.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A white clock face with a dark rim sits in the centre; the red minute hand spins round four times and the hour hand moves a third of the way during the loop, while the clock gives a small tick-shake four times.
+
+### M-1063 · Battery Charging
+- **Suggested sound:** SX-21 Short Riser
+- **When to use:** A battery fills from red to green.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A battery with a white outline and a lightning bolt pops in at the centre; its level fills from almost empty to full while the colour changes from red to orange to green. Holds full, then shrinks away.
+
+### M-1064 · Sale Badge
+- **Suggested sound:** SX-17 Soft Impact
+- **When to use:** A spinning sale badge with a discount pops in.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A red starburst sale badge with a white outline spins in from 0 at the centre (half a turn), settles slightly tilted, pulses once, with faint yellow rays turning behind it. It reads “-50%” and “خصم” (sale) – both editable. Then it spins away.
+
+### M-1065 · Gift Box
+- **Suggested sound:** SX-09 Pop
+- **When to use:** A gift box shakes, opens and bursts with confetti.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A red gift box with a yellow ribbon and bow sits in the middle, shakes side to side three times, then the lid pops up and tips off while about 16 bits of colourful confetti burst out of the box and fall. The lid comes back down at the end of the loop.
+
+### M-1066 · Heartbeat Line
+- **Suggested sound:** SX-28 Digital Blip
+- **When to use:** A glowing heartbeat line runs across the screen.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeOutBack
+- **Spec:** A glowing green heart-monitor line draws itself from left to right across the middle of the frame with two sharp heartbeat spikes, holds for a moment, then fades.
+
+### M-1067 · Trophy
+- **Suggested sound:** SX-18 Cinematic Impact
+- **When to use:** A gold trophy drops in and shines.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A gold trophy with a star on it drops from above into the centre, squashes and bounces once as it lands, then a white shine sweeps across the cup. Holds, then shrinks away.
+
+### M-1068 · Calendar Flip
+- **Suggested sound:** SX-04 Swipe
+- **When to use:** A calendar page flips to the next day.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A desk calendar with a red header pops in at the centre showing “14”; its page flips down out of view and the next day “15” shows underneath. Holds, then shrinks away. The numbers can be changed.
 
 ## Fonts
 

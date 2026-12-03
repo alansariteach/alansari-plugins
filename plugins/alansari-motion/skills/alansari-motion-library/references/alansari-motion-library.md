@@ -1,6 +1,6 @@
 # Alansari.Tech Motion Library v2.0
 
-1068 named motion presets for AI-assisted video editing (Instagram Reels / TikTok / Shorts).
+1093 named motion presets for AI-assisted video editing (Instagram Reels / TikTok / Shorts).
 
 ## Instructions for the AI editor
 - When the user names a motion by ID (e.g. `M-016`) or by name, implement it exactly as specified below.
@@ -6202,6 +6202,206 @@
 - **Duration:** 2.8s loop
 - **Easing:** easeOutBack
 - **Spec:** A desk calendar with a red header pops in at the centre showing “14”; its page flips down out of view and the next day “15” shows underneath. Holds, then shrinks away. The numbers can be changed.
+
+### M-1069 · Piggy Bank
+- **Suggested sound:** SX-15 Confirm Ding
+- **When to use:** Coins drop one by one into a piggy bank.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A pink piggy bank pops in at the centre. Three gold coins drop from above the frame one after another (0.6s apart), spinning, and slip into the slot on its back; the pig squashes a little each time. Sparkles flash, then it shrinks away.
+
+### M-1070 · Hourglass
+- **Suggested sound:** SX-12 Tick
+- **When to use:** Sand runs through an hourglass, then it flips.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.6s loop
+- **Easing:** easeOutBack
+- **Spec:** A wooden hourglass pops in at the centre. Golden sand pours from the top bulb through the neck in a thin stream and piles up in the bottom bulb; when the top is empty the hourglass flips over, ready to run again.
+
+### M-1071 · Emoji Reactions
+- **Suggested sound:** SX-09 Pop
+- **When to use:** Laughing, shocked and heart-eyes faces pop in and bob.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** Three round emoji faces pop in side by side, 0.25s apart: one laughing with tears, one shocked with wide eyes and an open mouth, and one with heart eyes. Each bobs and tilts gently while they hold, then they shrink away.
+
+### M-1072 · Pointing Hand
+- **Suggested sound:** SX-07 Click
+- **When to use:** A hand points and taps at something on screen.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A cartoon hand with a blue cuff pops in, pointing to the left, and taps forward three times; a white ring ripples out from the fingertip with each tap. Holds, then shrinks away. Place it next to what you want people to look at.
+
+### M-1073 · Lock and Unlock
+- **Suggested sound:** SX-08 UI Click
+- **When to use:** A red padlock unlocks and turns green, then locks again.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A red padlock pops in at the centre. The keyhole turns, the shackle springs up and the lock turns green (open). It holds open, then the shackle snaps back down and it turns red again before shrinking away.
+
+### M-1074 · Security Shield
+- **Suggested sound:** SX-16 Triangle Shine
+- **When to use:** A blue shield pops in, a tick draws on it and it glows.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.8s loop
+- **Easing:** easeOutBack
+- **Spec:** A blue shield with a white outline pops in at the centre; a white tick draws itself on it, two blue rings ripple out behind it and a light shine sweeps across. Holds, then shrinks away.
+
+### M-1075 · Wi-Fi Signal
+- **Suggested sound:** SX-28 Digital Blip
+- **When to use:** Wi-Fi bars light up one after another.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeOutBack
+- **Spec:** A white Wi-Fi sign pops in at the centre with a soft blue glow: the dot and the three arcs light up one after another from the bottom, hold at full signal, then dim and the sign shrinks away.
+
+### M-1076 · Dallah Pouring Coffee
+- **Suggested sound:** SX-05 Soft Swoosh
+- **When to use:** A brass dallah pours Arabic coffee into a finjan.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.4s loop
+- **Easing:** easeOutBack
+- **Spec:** A brass dallah (Arabic coffee pot) and a small white finjan pop in. The dallah tilts forward and pours a thin stream of golden coffee into the finjan, which fills up; the dallah tilts back and wisps of steam rise from the cup. Then both shrink away.
+
+### M-1077 · Tea Glass (Istikana)
+- **Suggested sound:** SX-10 Plop
+- **When to use:** A tea glass fills with red tea and steams.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A clear istikana (Gulf tea glass) on a white saucer pops in; red tea fills it from the bottom, a spoon gives a little stir, and wisps of steam rise from the top. Holds, then shrinks away.
+
+### M-1078 · Incense Burner (Mabkhara)
+- **Suggested sound:** SX-03 Long Swoosh
+- **When to use:** A mabkhara glows and bukhoor smoke curls up.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.2s loop
+- **Easing:** easeOutBack
+- **Spec:** A dark wooden mabkhara (incense burner) with gold studs pops in; the coals on top glow orange and soft wisps of bukhoor smoke curl up from it continuously, drifting side to side and fading. Holds, then shrinks away.
+
+### M-1079 · Ramadan Lantern and Crescent
+- **Suggested sound:** SX-16 Triangle Shine
+- **When to use:** A glowing lantern swings down and a crescent shines.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.4s loop
+- **Easing:** easeOutBack
+- **Spec:** A brass Ramadan lantern with warm glowing panels drops in on its chain from the top edge and swings gently to rest, its light flickering softly, while a golden crescent fades in at the top corner with small twinkling stars. Then the lantern rises back out.
+
+### M-1080 · Eidiya Envelope
+- **Suggested sound:** SX-11 Pop In
+- **When to use:** An Eid envelope opens and banknotes slide out.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A green Eid envelope with a gold edge and the word “عيدية” pops in. Its flap flips open and three colourful banknotes marked in Kuwaiti dinars slide up out of it, fanned, with gold sparkles. They slide back in, the flap closes and the envelope shrinks away. The text can be changed.
+
+### M-1081 · Sadu Frame
+- **Suggested sound:** SX-04 Swipe
+- **When to use:** A Kuwaiti Sadu weave border builds around the frame.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.4s loop
+- **Easing:** easeOutBack
+- **Spec:** Bands of traditional Kuwaiti Sadu weaving (red triangles, black ground, cream lines and dots) grow out from the middle of each edge until they frame the whole shot: top and bottom first, then the sides. They hold as a frame, then fade out. Fills any video size.
+
+### M-1082 · Islamic Geometric Star
+- **Suggested sound:** SX-20 Riser
+- **When to use:** A gold eight-point Islamic star draws itself and turns.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.6s loop
+- **Easing:** easeOutBack
+- **Spec:** Gold lines draw themselves one after another at the centre to build a classic Islamic geometric pattern: an outer circle, two overlapping squares forming an eight-point star, an inner star, a ring and a small star in the middle, with a soft gold fill. The whole pattern turns slowly, then fades.
+
+### M-1083 · Palm Tree and Dates
+- **Suggested sound:** SX-10 Plop
+- **When to use:** A palm tree sways and dates drop from it.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.4s loop
+- **Easing:** easeOutBack
+- **Spec:** A date palm pops in at the centre; its green fronds sway gently in the breeze and three ripe dates drop from the bunch under the crown, bouncing once as they land at its foot. Holds, then shrinks away.
+
+### M-1084 · Kuwait Towers
+- **Suggested sound:** SX-21 Short Riser
+- **When to use:** Kuwait Towers draw themselves in glowing lines.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.6s loop
+- **Easing:** easeOutBack
+- **Spec:** The three Kuwait Towers draw themselves in glowing white lines on a ground line: the tall tower with its two spheres, the middle tower with one sphere and the thin third spire. As each sphere finishes it fills with the towers’ blue and green discs. Holds, then fades.
+
+### M-1085 · Sticker: Ya Salam
+- **Suggested sound:** SX-09 Pop
+- **When to use:** A yellow “يا سلام” sticker pops in and wiggles.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeOutBack
+- **Spec:** A yellow rounded sticker with a thick white border and the words “يا سلام” pops in at the centre, gives a playful wiggle, holds, then shrinks away. The text can be changed.
+
+### M-1086 · Sticker: Wanasa
+- **Suggested sound:** SX-11 Pop In
+- **When to use:** Colourful “وناسة” letters bounce with sparkles.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeOutBack
+- **Spec:** The word “وناسة” in chunky letters with a yellow-orange-pink gradient, a white outline and a purple drop shadow pops in and keeps bouncing, while four yellow sparkles twinkle around it. Then it shrinks away. The text can be changed.
+
+### M-1087 · Sticker: Sij?!
+- **Suggested sound:** SX-17 Soft Impact
+- **When to use:** A red comic burst “صج؟!” punches in.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeOutBack
+- **Spec:** A red jagged comic burst with a yellow centre and the words “صج؟!” (really?!) punches in at the centre with a big overshoot, pulses twice, holds, then shrinks away. The text can be changed.
+
+### M-1088 · Sticker: Masha’Allah
+- **Suggested sound:** SX-16 Triangle Shine
+- **When to use:** A green and gold “ما شاء الله” banner with a shine.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeOutBack
+- **Spec:** An elegant dark green banner with a thin gold border and gold text “ما شاء الله” pops in at the centre; a soft light shine sweeps across it. Holds, then shrinks away. The text can be changed.
+
+### M-1089 · Sticker: La Ytoofk
+- **Suggested sound:** SX-04 Swipe
+- **When to use:** A red “لا يطوفك” tag slides in and pulses.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 2.4s loop
+- **Easing:** easeOutBack
+- **Spec:** A red arrow-shaped tag that reads “لا يطوفك” (don’t miss it) slides in from the right, overshoots slightly and settles at the centre, pulses twice, then slides out to the left. The text can be changed.
+
+### M-1090 · Fingerprint Scan
+- **Suggested sound:** SX-27 Data Reveal
+- **When to use:** A fingerprint is scanned line by line and verified.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A faint white fingerprint inside four corner brackets pops in at the centre. A glowing green scan line moves down over it and the ridges turn bright green behind the line; then a green tick badge pops on the corner. Holds, then shrinks away.
+
+### M-1091 · Radar Scan
+- **Suggested sound:** SX-28 Digital Blip
+- **When to use:** A green radar sweeps round and finds targets.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3s loop
+- **Easing:** easeOutBack
+- **Spec:** A round dark radar screen with green rings and cross lines pops in. A bright green sweep turns round once per loop, and four target dots flash up exactly as the sweep passes over them, then fade until the next pass.
+
+### M-1092 · Face Scan
+- **Suggested sound:** SX-27 Data Reveal
+- **When to use:** A face is mapped with dots and verified.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.2s loop
+- **Easing:** easeOutBack
+- **Spec:** Four white corner brackets pop in at the centre; glowing blue dots appear one by one to map out a face (outline, brows, eyes, nose and mouth) while a blue scan line moves down and back up. Then the brackets turn green and a green “تم التحقق ✓” (verified) label appears. Holds, then shrinks away. The text can be changed.
+
+### M-1093 · Breaking News Bar
+- **Suggested sound:** SX-19 Dramatic Hit
+- **When to use:** A red “عاجل” tag and news bar slide in at the bottom.
+- **Content the user must provide:** No content needed from you.
+- **Duration:** 3.4s loop
+- **Easing:** easeOutBack
+- **Spec:** At the lower part of the frame a red “عاجل” (breaking) tag with a blinking white dot slides in from the right, then a white bar stretches out beside it and the headline “خبر مهم الحين” rises into it. Holds, then fades. Fills any video size; the text can be changed.
 
 ## Fonts
 

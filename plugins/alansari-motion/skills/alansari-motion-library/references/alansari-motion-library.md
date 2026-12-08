@@ -7017,4 +7017,4 @@
 | SX-28 | Digital Blip (بليب رقمي) | UI | https://alansaritech.com/motion/sfx/SX-28.mp3 |
 
 ---
-@alansari.tech · Instagram: instagram.com/alansari.tech · Telegram: t.me/Alansaritech · Email: info@alansaritech.com
+@alansari.tech · Instagram: instagram.com/alansari.tech · Telegram: t.me/Alansaritech · WhatsApp: wa.me/96597122534 · Email: info@alansaritech.com

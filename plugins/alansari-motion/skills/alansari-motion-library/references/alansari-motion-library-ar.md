@@ -7018,4 +7018,4 @@
 | SX-28 | Digital Blip (بليب رقمي) | واجهة | https://alansaritech.com/motion/sfx/SX-28.mp3 |
 
 ---
-@alansari.tech · إنستغرام: instagram.com/alansari.tech · تلغرام: t.me/Alansaritech · الإيميل: info@alansaritech.com
+@alansari.tech · إنستغرام: instagram.com/alansari.tech · تلغرام: t.me/Alansaritech · واتساب: wa.me/96597122534 · الإيميل: info@alansaritech.com
